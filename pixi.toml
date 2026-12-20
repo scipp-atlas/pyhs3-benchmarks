@@ -68,3 +68,14 @@ pyhs3.git = "https://github.com/scipp-atlas/pyhs3.git"
 pyhs3.rev = "main"
 root = ">=6.40.2,<7"
 zensical = ">=0.0.46,<0.0.47"
+
+[feature.validation.dependencies]
+# validation/: minimizers and plotting style used by the bbyy scripts
+iminuit = "*"
+optimistix = "*"
+
+[feature.validation.pypi-dependencies]
+aquarel = ">=0.0.7, <0.0.8"
+
+[environments]
+validation = ["validation"]
